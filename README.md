@@ -1,5 +1,5 @@
 # 🦖 Hey! I'm Trystan.
-I’m a software developer that loves creating for people. <br>
+I’m a software developer who loves learning and building things that matter <br><br>
 📚 Computer Science @ Université de Sherbrooke <br><br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/trystank) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:trystankhang@gmail.com) 
